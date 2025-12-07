@@ -1,0 +1,33 @@
+PAYROLL EXPORT REPORT
+==================================================
+
+Employee: fvgb
+Period: 2025-11
+Gross: $2000.00
+Deductions: $200.00
+Net: $1800.00
+------------------------------
+Employee: fvgb
+Period: 2027-12
+Gross: $2000.00
+Deductions: $200.00
+Net: $1800.00
+------------------------------
+Employee: fvgb
+Period: 2025-11
+Gross: $2000.00
+Deductions: $200.00
+Net: $1800.00
+------------------------------
+Employee: fvgb
+Period: 2025-12
+Gross: $2000.00
+Deductions: $200.00
+Net: $1800.00
+------------------------------
+Employee: fvgb
+Period: 2025-11
+Gross: $2000.00
+Deductions: $200.00
+Net: $1800.00
+------------------------------
